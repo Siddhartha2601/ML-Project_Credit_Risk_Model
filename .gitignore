@@ -2,6 +2,10 @@
 __pycache__/
 *.py[codz]
 *$py.class
+.idea/
+artifacts/
+__pycache__/
+*.joblib
 
 # C extensions
 *.so
